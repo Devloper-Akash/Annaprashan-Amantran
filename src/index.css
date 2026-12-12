@@ -1,0 +1,324 @@
+@import '@fontsource/galada/400.css';
+@import '@fontsource/noto-serif-bengali/400.css';
+@import '@fontsource/noto-serif-bengali/600.css';
+@import '@fontsource/noto-serif-bengali/700.css';
+@import '@fontsource/noto-sans-bengali/400.css';
+@import '@fontsource/noto-sans-bengali/500.css';
+@import '@fontsource/noto-sans-bengali/600.css';
+@import '@fontsource/noto-sans-bengali/700.css';
+@import '@fontsource/hind-siliguri/500.css';
+@import '@fontsource/hind-siliguri/600.css';
+
+@import 'tailwindcss';
+
+:root {
+  --bg-ivory: #fdf7f2;
+  --bg-blush: #fae7e6;
+  --bg-petal: #f7d8dc;
+  --ink-crimson: #9e1f2d;
+  --ink-deep: #3d1e24;
+  --ink-muted: #6c464d;
+  --gold-light: #f0cf85;
+  --gold-main: #c7933b;
+  --gold-deep: #96661c;
+  --lotus-pink: #eb7e96;
+  --marigold: #eb9026;
+  --leaf-green: #4e7a48;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-ivory);
+  color: var(--ink-deep);
+  font-family: 'Noto Sans Bengali', 'Hind Siliguri', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  overflow-x: clip;
+  background-color: var(--bg-ivory);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 15% 10%, rgba(246, 198, 206, 0.54), transparent 70%),
+    radial-gradient(ellipse 75% 45% at 88% 18%, rgba(244, 212, 162, 0.38), transparent 65%),
+    radial-gradient(ellipse 70% 55% at 50% 52%, rgba(251, 224, 226, 0.48), transparent 72%),
+    radial-gradient(ellipse 80% 50% at 12% 85%, rgba(244, 212, 162, 0.34), transparent 68%),
+    radial-gradient(ellipse 75% 50% at 90% 90%, rgba(242, 188, 198, 0.48), transparent 70%);
+  background-attachment: scroll;
+}
+
+.font-calligraphy {
+  font-family: 'Galada', 'Noto Serif Bengali', serif;
+}
+
+.font-serif-bn {
+  font-family: 'Noto Serif Bengali', serif;
+}
+
+.font-sans-bn {
+  font-family: 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;
+}
+
+/* Soft parchment invitation card surface with rich gold framing */
+.parchment-card {
+  background: linear-gradient(180deg, rgba(255, 251, 246, 0.94) 0%, rgba(253, 239, 235, 0.92) 100%);
+  border: 1.5px solid rgba(199, 147, 59, 0.62);
+  box-shadow:
+    0 20px 48px -16px rgba(132, 65, 68, 0.2),
+    0 3px 12px rgba(199, 147, 59, 0.14),
+    inset 0 0 0 4px rgba(255, 250, 243, 0.88),
+    inset 0 0 0 5.5px rgba(212, 167, 88, 0.42);
+}
+
+/* Traditional scalloped gold plaque */
+.gold-plaque {
+  background: linear-gradient(180deg, rgba(255, 249, 240, 0.97) 0%, rgba(252, 235, 221, 0.94) 100%);
+  border: 2px solid rgba(199, 147, 59, 0.78);
+  box-shadow:
+    0 16px 38px -10px rgba(158, 31, 45, 0.18),
+    0 0 28px rgba(240, 207, 133, 0.24),
+    inset 0 0 0 4px rgba(255, 252, 246, 0.92),
+    inset 0 0 0 5.5px rgba(199, 147, 59, 0.4);
+}
+
+/* Royal Bengali Palace Entrance Door Surface */
+.gate-door-surface {
+  background:
+    radial-gradient(circle at 50% 48%, rgba(255, 247, 234, 0.96) 0%, rgba(251, 225, 225, 0.97) 48%, rgba(235, 186, 194, 0.98) 100%);
+  box-shadow:
+    inset 0 0 56px rgba(168, 108, 36, 0.2),
+    inset 0 0 0 3px rgba(199, 147, 59, 0.78),
+    0 12px 40px rgba(84, 24, 34, 0.28);
+}
+
+/* Subtle sparkling watercolor dust dots */
+.stardust-overlay {
+  background-image:
+    radial-gradient(circle at 18% 24%, rgba(226, 183, 100, 0.5) 1.3px, transparent 1.9px),
+    radial-gradient(circle at 82% 16%, rgba(235, 126, 150, 0.4) 1.3px, transparent 2px),
+    radial-gradient(circle at 36% 68%, rgba(226, 183, 100, 0.44) 1.1px, transparent 1.7px),
+    radial-gradient(circle at 72% 78%, rgba(226, 183, 100, 0.4) 1.5px, transparent 2.2px),
+    radial-gradient(circle at 54% 38%, rgba(235, 126, 150, 0.3) 1.1px, transparent 1.7px);
+  background-size: 240px 240px;
+}
+
+/* Sweeping golden video-card shimmer across key plaques & buttons */
+.card-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: -40% -80%;
+  background: linear-gradient(
+    115deg,
+    transparent 35%,
+    rgba(255, 245, 214, 0.44) 48%,
+    rgba(255, 255, 255, 0.58) 50%,
+    rgba(255, 245, 214, 0.44) 52%,
+    transparent 65%
+  );
+  transform: translate3d(-65%, 0, 0);
+  animation: shimmer-sweep 6.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Offscreen section paint optimization */
+.lazy-section {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}
+
+@keyframes shimmer-sweep {
+  0%,
+  52% {
+    transform: translate3d(-70%, 0, 0);
+  }
+  84%,
+  100% {
+    transform: translate3d(70%, 0, 0);
+  }
+}
+
+@keyframes petal-fall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.88;
+  }
+  85% {
+    opacity: 0.78;
+  }
+  100% {
+    transform: translate3d(var(--drift-x, 36px), 108vh, 0) rotate(var(--spin-deg, 280deg));
+    opacity: 0;
+  }
+}
+
+@keyframes ember-rise {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.75);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(var(--ember-drift, 18px), -62vh, 0) scale(1.15);
+    opacity: 0;
+  }
+}
+
+@keyframes aura-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(28px, -22px, 0) scale(1.08);
+  }
+}
+
+@keyframes gentle-bob {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-1.5deg);
+  }
+  50% {
+    transform: translate3d(0, -11px, 0) rotate(1.5deg);
+  }
+}
+
+@keyframes garland-sway {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-0.6deg);
+  }
+  50% {
+    transform: translate3d(0, 2px, 0) rotate(0.6deg);
+  }
+}
+
+@keyframes string-sway {
+  0%,
+  100% {
+    transform: rotate(-2.2deg);
+  }
+  50% {
+    transform: rotate(2.2deg);
+  }
+}
+
+@keyframes halo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes halo-spin-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes flame-flicker {
+  0%,
+  100% {
+    transform: scale(1) skewX(-1deg);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scale(1.08, 1.15) skewX(2deg);
+    opacity: 1;
+  }
+}
+
+@keyframes sparkle-twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.75) rotate(0deg);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.25) rotate(22deg);
+  }
+}
+
+.animate-petal {
+  animation: petal-fall var(--fall-duration, 14s) linear var(--fall-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+.animate-ember {
+  animation: ember-rise var(--ember-duration, 9s) ease-out var(--ember-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+.animate-aura {
+  animation: aura-drift var(--aura-duration, 16s) ease-in-out var(--aura-delay, 0s) infinite;
+  will-change: transform;
+}
+
+.animate-bob {
+  animation: gentle-bob var(--bob-duration, 4.8s) ease-in-out var(--bob-delay, 0s) infinite;
+  will-change: transform;
+}
+
+.animate-garland {
+  animation: garland-sway 5.4s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.animate-string {
+  animation: string-sway var(--sway-duration, 4.4s) ease-in-out var(--sway-delay, 0s) infinite;
+  transform-origin: top center;
+}
+
+.animate-halo {
+  animation: halo-spin 38s linear infinite;
+}
+
+.animate-halo-slow {
+  animation: halo-spin 64s linear infinite;
+}
+
+.animate-halo-reverse {
+  animation: halo-spin-reverse 52s linear infinite;
+}
+
+.animate-flame {
+  animation: flame-flicker 1.6s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+.animate-twinkle {
+  animation: sparkle-twinkle var(--twinkle-duration, 3.2s) ease-in-out var(--twinkle-delay, 0s) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
