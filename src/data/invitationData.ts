@@ -90,7 +90,7 @@ export const INVITATION_DATA = {
         iconType: 'father',
         column: 'left',
         side: 'paternal',
-        blessingNote: 'বাবা যতন, মা লক্ষ্মী — ছোট্ট অংশিকার প্রথম অন্নগ্রহণে আনন্দে আত্মহারা।',
+        blessingNote: 'আদরের রাজকন্যার প্রথম অন্নগ্রহণে বাবার মন আজ অফুরান আনন্দ ও আশীর্বাদে ভরে উঠেছে।',
       },
       {
         id: 'mother',
@@ -108,7 +108,7 @@ export const INVITATION_DATA = {
         iconType: 'brother',
         column: 'left',
         side: 'paternal',
-        blessingNote: 'দাদা অংশু বলছে আদর করে — “তুই যে সবার সেরা।”',
+        blessingNote: 'দাদার আদর, খুনসুটি আর অফুরান ভালোবাসায় রঙিন হয়ে উঠুক ছোট্ট বোনের শৈশব।',
       },
       {
         id: 'paternal-grandfather',
