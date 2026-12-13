@@ -151,6 +151,9 @@ export const ScheduleSection: React.FC = () => {
           <CalendarHeart size={16} weight="duotone" className="shrink-0 text-[#c7933b]" />
           <span className="font-sans-bn">{countdownLabel}</span>
         </div>
+        <p className="font-sans-bn mx-auto mt-4 max-w-2xl px-3 text-sm leading-7 text-[#76545a] sm:text-base">
+          দুটি শুভ দিনে, অন্নপ্রাশনের পবিত্র মুহূর্ত আর প্রীতিভোজের আনন্দে—আপনাদের সান্নিধ্যেই পূর্ণ হবে এই উৎসব।
+        </p>
       </motion.div>
 
       {/* Two Royal Patrika Event Cards with Ornamental Connector */}
