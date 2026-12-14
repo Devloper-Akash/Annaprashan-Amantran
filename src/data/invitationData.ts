@@ -10,14 +10,14 @@ export interface FamilyMember {
   relation: string;
   name: string;
   iconType:
-    | 'father'
-    | 'mother'
-    | 'brother'
-    | 'grandfather_paternal'
-    | 'grandmother_paternal'
-    | 'grandfather_maternal'
-    | 'grandmother_maternal'
-    | 'uncle';
+  | 'father'
+  | 'mother'
+  | 'brother'
+  | 'grandfather_paternal'
+  | 'grandmother_paternal'
+  | 'grandfather_maternal'
+  | 'grandmother_maternal'
+  | 'uncle';
   column: 'left' | 'right';
   side: 'paternal' | 'maternal';
   blessingNote: string;
@@ -52,6 +52,16 @@ export interface ContactPerson {
   whatsappHref: string;
 }
 
+export interface MonthlyMemoryPhoto {
+  id: string;
+  monthLabelBn: string;
+  monthLabelEn: string;
+  title: string;
+  caption: string;
+  photoSrc: string;
+  photoAlt: string;
+}
+
 export const INVITATION_DATA = {
   hero: {
     heading: 'শুভ অন্নপ্রাশন',
@@ -67,17 +77,175 @@ export const INVITATION_DATA = {
     photoSrc: './images/anshika-portrait.jpg',
     photoAlt: 'ছোট্ট রাজকন্যা অংশিকার আসল ছবি',
     poemLines: [
-      'আমি হলাম ছোট্ট অংশিকা, খাব আমি ভাত;',
-      'সবাই কিন্তু আসবে সেদিন, দিতে আশীর্বাদ।',
+      'আমি তোমাদের ছোট্ট অংশিকা, খাব আমি ভাত;',
+      'তোমরা সবাই  আসবে সেদিন, দিতে আশীর্বাদ।',
       'আড্ডা হবে, মজা হবে, হবে ফটোশুট;',
       'না আসলে মিস হবে, আমার নতুন লুক।',
       'বাবা যতন, মা লক্ষ্মী, খুশিতে আত্মহারা;',
-      'দাদা অংশু বলছে আমায়, “তুই যে সবার সেরা।”',
-      'নতুন জামা, নতুন শাড়ি, শপিং হলো ভারী;',
+      'অংশু দাদা বলছে আমায়, “তুই যে সবার সেরা।”',
+      'নতুন জামা, নতুন শাড়ি, শপিং হলো ভারী ভারী;',
       'তাইতো বলি, এসো সবাই, কোরো না যে দেরি।',
       'আশীর্বাদ আর আদর নিয়ে, এসো আমার বাড়ি;',
-      'না আসলে তোমরা সবাই, সবার সাথে আড়ি।',
+      'না আসলে তোমরা, সবাই তোমাদের সবার সাথে আড়ি।',
     ],
+  },
+
+  memories: {
+    badge: '৬ মাসের মধুর স্মৃতি',
+    heading: 'ছোট্ট অংশিকার বেড়ে ওঠা',
+    subtitle: 'মাস পেরিয়ে মাসের গল্পে—আমাদের আদরের রাজকন্যার মিষ্টি কিছু মুহূর্ত।',
+    photos: [
+      {
+        id: 'august',
+        monthLabelBn: 'আগস্ট ২০২৬',
+        monthLabelEn: 'August',
+        title: 'দাদার কোলে ছোট্ট পরী',
+        caption:
+          'দাদা অংশুর আদরভরা কোলে নিশ্চিন্তে শুয়ে থাকা মিষ্টি অংশিকা—ভাই-বোনের এই অটুট ভালোবাসাই আমাদের সবচেয়ে বড় আনন্দ।',
+        photoSrc: './images/anshika-august.jpg',
+        photoAlt: 'আগস্ট মাসে দাদা অংশুর কোলে ছোট্ট অংশিকা',
+      },
+      {
+        id: 'september',
+        monthLabelBn: 'সেপ্টেম্বর ২০২৬',
+        monthLabelEn: 'September',
+        title: 'বড় চশমায় দুষ্টু-মিষ্টি চাহনি',
+        caption:
+          'কপালে ছোট্ট কাজলের টিপ আর মাথায় বড় চশমা—বিস্ময়ভরা ওই দুটি চোখে যেন সারা পৃথিবীর কৌতূহল আর মিষ্টি দুষ্টুমি লুকিয়ে আছে।',
+        photoSrc: './images/anshika-september.jpg',
+        photoAlt: 'সেপ্টেম্বর মাসে বড় চশমা মাথায় ছোট্ট অংশিকা',
+      },
+      {
+        id: 'october',
+        monthLabelBn: 'অক্টোবর ২০২৬',
+        monthLabelEn: 'October',
+        title: 'ছোট্ট পায়ে বড় হওয়ার গল্প',
+        caption:
+          'হালকা গোলাপি পোশাকে, প্রিয়জনদের হাত ধরে একটু একটু করে দাঁড়িয়ে ওঠার চেষ্টা—প্রতিটি দিনেই আমাদের রাজকন্যা আরও একটু বড় হয়ে উঠছে।',
+        photoSrc: './images/anshika-october.jpg',
+        photoAlt: 'অক্টোবর মাসে গোলাপি পোশাকে দাঁড়িয়ে থাকা ছোট্ট অংশিকা',
+      },
+      {
+        id: 'november-1',
+        monthLabelBn: 'নভেম্বর ২০২৬',
+        monthLabelEn: 'November',
+        title: 'কালো চশমায় ছোট্ট তারকা',
+        caption:
+          'কমলা রঙের ছোট্ট জামা আর চোখে বড় কালো রোদচশমা—নভেম্বরের মিষ্টি দিনে আমাদের রাজকন্যার দারুণ স্টাইলিশ লুক!',
+        photoSrc: './images/anshika-november-1.jpeg',
+        photoAlt: 'নভেম্বর মাসে কালো সানগ্লাস পরা ছোট্ট অংশিকা',
+      },
+      {
+        id: 'november-2',
+        monthLabelBn: 'নভেম্বর ২০২৬',
+        monthLabelEn: 'November',
+        title: 'প্রিয়জন ও দাদাদের স্নেহের ঘের',
+        caption:
+          'লাল-সাদা শীতের পোশাকে প্রিয়জনের কোলে ছোট্ট অংশিকা, আর পাশে দাদাদের প্রাণখোলা হাসি—ভালোবাসায় ভরা এক অমূল্য পারিবারিক মুহূর্ত।',
+        photoSrc: './images/anshika-november-2.jpeg',
+        photoAlt: 'নভেম্বর মাসে পরিবার ও দাদাদের সঙ্গে ছোট্ট অংশিকা',
+      },
+      {
+        id: 'november-3',
+        monthLabelBn: 'নভেম্বর ২০২৬',
+        monthLabelEn: 'November',
+        title: 'দুষ্টু-মিষ্টি সানগ্লাস পোজ',
+        caption:
+          'কালো চশমার আড়াল থেকেও উঁকি দিচ্ছে নিষ্পাপ দুটি চোখ—ক্যামেরার সামনে আমাদের ছোট্ট মহারানীর আরেকটি মিষ্টি পোজ!',
+        photoSrc: './images/anshika-november-3.jpeg',
+        photoAlt: 'নভেম্বর মাসে সানগ্লাস পরে অংশিকার মিষ্টি পোজ',
+      },
+      {
+        id: 'november-4',
+        monthLabelBn: 'নভেম্বর ২০২৬',
+        monthLabelEn: 'November',
+        title: 'স্নানের ফেনায় মিষ্টি চুল',
+        caption:
+          'সকালের মিষ্টি রোদে স্নানের সময় শ্যাম্পুর ফেনায় তৈরি ছোট্ট দুটি চুলের ঝুঁটি—অংশিকার নির্মল চাহনি সবার মন ভরিয়ে দেয়।',
+        photoSrc: './images/anshika-november-4.jpeg',
+        photoAlt: 'নভেম্বর মাসে স্নানের সময় মিষ্টি অংশিকা',
+      },
+      {
+        id: 'november-5',
+        monthLabelBn: 'নভেম্বর ২০২৬',
+        monthLabelEn: 'November',
+        title: 'দাদার সঙ্গে মিষ্টি সেলফি',
+        caption:
+          'দাদার কাঁধে মাথা রেখে মিষ্টি সেলফি—লাল হুডিতে ছোট্ট অংশিকার আদুরে মুখ আর দাদার স্নেহভরা হাসি।',
+        photoSrc: './images/anshika-november-5.jpeg',
+        photoAlt: 'নভেম্বর মাসে দাদা অংশুর সঙ্গে ছোট্ট অংশিকার সেলফি',
+      },
+      {
+        id: 'november-6',
+        monthLabelBn: 'নভেম্বর ২০২৬',
+        monthLabelEn: 'November',
+        title: 'মিষ্টি রোদে সকালের স্নান',
+        caption:
+          'শীতের নরম রোদে বসে যত্নে সকালের স্নান—আদর আর ভালোবাসায় কাটছে আমাদের রাজকন্যার প্রতিটি সকাল।',
+        photoSrc: './images/anshika-november-6.jpeg',
+        photoAlt: 'নভেম্বর মাসে রোদে বসে সকালের স্নানের মুহূর্তে অংশিকা',
+      },
+      {
+        id: 'november-7',
+        monthLabelBn: 'নভেম্বর ২০২৬',
+        monthLabelEn: 'November',
+        title: 'স্নান শেষে কৌতূহলী চাহনি',
+        caption:
+          'হাতে কালো বালা আর ভেজা চুলে চারপাশ ঘুরে দেখার বিস্ময়—প্রতিটি দিন যেন নতুন কিছু আবিষ্কারের আনন্দ নিয়ে আসে।',
+        photoSrc: './images/anshika-november-7.jpeg',
+        photoAlt: 'নভেম্বর মাসে স্নানের সময় চারপাশ দেখা ছোট্ট অংশিকা',
+      },
+      {
+        id: 'december-1',
+        monthLabelBn: 'ডিসেম্বর ২০২৬',
+        monthLabelEn: 'December',
+        title: 'মায়ের কোলে ভুবনভোলানো হাসি',
+        caption:
+          'গোলাপি চেক ফ্রকে মায়ের কোলে উঠে খিলখিলিয়ে হাসি—মা-মেয়ের এই নির্মল ভালোবাসার মুহূর্তটি যেন পুরো পৃথিবী আলোকিত করে তোলে।',
+        photoSrc: './images/anshika-december-1.jpeg',
+        photoAlt: 'ডিসেম্বর মাসে মায়ের কোলে হাস্যোজ্জ্বল অংশিকা',
+      },
+      {
+        id: 'december-2',
+        monthLabelBn: 'ডিসেম্বর ২০২৬',
+        monthLabelEn: 'December',
+        title: 'শীতের হুডিতে আদুরে রাজকন্যা',
+        caption:
+          'সবুজ ও তারা-ছাপা শীতের পোশাক পরে বিছানায় শুয়ে উজ্জ্বল চোখে তাকিয়ে থাকা—ডিসেম্বরের মিষ্টি শীতে একদম আদুরে রাজকন্যা।',
+        photoSrc: './images/anshika-december-2.jpeg',
+        photoAlt: 'ডিসেম্বর মাসে সবুজ শীতের পোশাকে ছোট্ট অংশিকা',
+      },
+      {
+        id: 'december-3',
+        monthLabelBn: 'ডিসেম্বর ২০২৬',
+        monthLabelEn: 'December',
+        title: 'ছোট্ট হাতে সবাইকে হ্যালো!',
+        caption:
+          'মায়ের কোলে বসে ছোট্ট হাত নেড়ে যেন সবাইকে কাছে ডাকছে অংশিকা—অন্নপ্রাশনের উৎসবে সবার আশীর্বাদের অপেক্ষায় আছে সে।',
+        photoSrc: './images/anshika-december-3.jpeg',
+        photoAlt: 'ডিসেম্বর মাসে মায়ের কোলে হাত নেড়ে ডাকা অংশিকা',
+      },
+      {
+        id: 'december-4',
+        monthLabelBn: 'ডিসেম্বর ২০২৬',
+        monthLabelEn: 'December',
+        title: 'পুজোর প্রাঙ্গণে আশীর্বাদের মুহূর্ত',
+        caption:
+          'হলুদ শীতের পোশাকে দেবীর পবিত্র প্রতিমার সামনে প্রিয়জনের কোলে ছোট্ট অংশিকা—আশীর্বাদে সুন্দর ও মঙ্গলময় হোক তার আগামী দিন।',
+        photoSrc: './images/anshika-december-4.jpeg',
+        photoAlt: 'ডিসেম্বর মাসে প্রতিমার সামনে হলুদ পোশাকে ছোট্ট অংশিকা',
+      },
+      {
+        id: 'december-5',
+        monthLabelBn: 'ডিসেম্বর ২০২৬',
+        monthLabelEn: 'December',
+        title: 'উজ্জ্বল চোখের মিষ্টি গল্প',
+        caption:
+          'কপালে কাজলের টিপ আর গোল গোল উজ্জ্বল চোখ—ছয় মাসের পথে পা রেখে প্রতিদিন নতুন হাসি আর আনন্দে ভরিয়ে দিচ্ছে আমাদের ঘর।',
+        photoSrc: './images/anshika-december-5.jpeg',
+        photoAlt: 'ডিসেম্বর মাসে উজ্জ্বল চোখে তাকানো ছোট্ট অংশিকা',
+      },
+    ] as MonthlyMemoryPhoto[],
   },
 
   family: {
@@ -139,7 +307,7 @@ export const INVITATION_DATA = {
       },
       {
         id: 'maternal-grandmother',
-        relation: 'দিদি',
+        relation: 'দিদা',
         name: 'চপলা হালদার',
         iconType: 'grandmother_maternal',
         column: 'right',
@@ -162,17 +330,6 @@ export const INVITATION_DATA = {
     heading: 'অনুষ্ঠান সূচি',
     events: [
       {
-        id: 'annaprashan',
-        title: 'শুভ অন্নপ্রাশন',
-        englishDate: '১০ই জানুয়ারী ২০২৭',
-        bengaliDate: '২৫শে পৌষ ১৪৩৩',
-        day: 'রবিবার',
-        // সময় নির্ধারিত হলে এখানে পরিবর্তন করুন (উদাহরণ: "সকাল ১১:০০ টা")
-        timing: 'সময় শীঘ্রই জানানো হবে',
-        badgeText: 'প্রথম পর্ব • অন্নপ্রাশন',
-        highlightNote: 'ছোট্ট অংশিকার জীবনের প্রথম অন্নগ্রহণ ও আশীর্বাদ',
-      },
-      {
         id: 'pritibhoj',
         title: 'প্রীতিভোজ',
         englishDate: '১৭ই জানুয়ারী ২০২৭',
@@ -180,7 +337,7 @@ export const INVITATION_DATA = {
         day: 'রবিবার',
         // সময় নির্ধারিত হলে এখানে পরিবর্তন করুন (উদাহরণ: "দুপুর ১:০০ টা ও সন্ধ্যা ৭:০০ টা")
         timing: 'সময় শীঘ্রই জানানো হবে',
-        badgeText: 'দ্বিতীয় পর্ব • প্রীতিভোজ',
+        badgeText: 'শুভ আমন্ত্রণ • প্রীতিভোজ',
         highlightNote: 'প্রিয়জনদের সঙ্গে আনন্দ, আশীর্বাদ ও আপ্যায়ন',
       },
     ] as EventItem[],

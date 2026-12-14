@@ -4,8 +4,6 @@ import { CalendarHeart, CalendarPlus, Clock, Sparkle } from '@phosphor-icons/rea
 import { INVITATION_DATA, type EventItem } from '../data/invitationData';
 import {
   AlponaWatermark,
-  BrassDiya,
-  ConchShellMotif,
   CornerFlourish,
   FestiveButterfly,
   LotusFlower,
@@ -25,17 +23,9 @@ function toBengaliDigits(value: number): string {
 function getCountdownLabel(): string {
   const now = new Date();
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
-  const annaprashanDay = new Date(2027, 0, 10).getTime();
   const pritibhojDay = new Date(2027, 0, 17).getTime();
   const msPerDay = 86_400_000;
 
-  if (today < annaprashanDay) {
-    const days = Math.round((annaprashanDay - today) / msPerDay);
-    return `শুভ অন্নপ্রাশনের আর মাত্র ${toBengaliDigits(days)} দিন বাকি`;
-  }
-  if (today === annaprashanDay) {
-    return 'আজই অংশিকার শুভ অন্নপ্রাশন!';
-  }
   if (today < pritibhojDay) {
     const days = Math.round((pritibhojDay - today) / msPerDay);
     return `শুভ প্রীতিভোজের আর মাত্র ${toBengaliDigits(days)} দিন বাকি`;
@@ -56,20 +46,6 @@ interface EventVisualTheme {
 }
 
 const EVENT_THEMES: Record<string, EventVisualTheme> = {
-  annaprashan: {
-    bannerGradient: 'from-[#8f1826] via-[#ad2334] to-[#7d1521]',
-    dateBadgeBg: 'from-[#9e1f2d] to-[#c43344]',
-    calendarDates: { start: '20270110', end: '20270111' },
-    dayNumber: '১০',
-    monthLabel: 'জানুয়ারী',
-    renderCrest: () => (
-      <div className="flex items-center justify-center gap-1.5">
-        <ConchShellMotif size={26} />
-        <BrassDiya size={36} />
-        <ConchShellMotif size={26} flip />
-      </div>
-    ),
-  },
   pritibhoj: {
     bannerGradient: 'from-[#a62235] via-[#bf4b2b] to-[#8f1c2b]',
     dateBadgeBg: 'from-[#b5372b] to-[#d97724]',
@@ -86,7 +62,7 @@ const EVENT_THEMES: Record<string, EventVisualTheme> = {
   },
 };
 
-const DEFAULT_THEME = EVENT_THEMES.annaprashan;
+const DEFAULT_THEME = EVENT_THEMES.pritibhoj;
 
 function buildCalendarUrl(event: EventItem, theme: EventVisualTheme): string {
   const params = new URLSearchParams({
@@ -152,24 +128,12 @@ export const ScheduleSection: React.FC = () => {
           <span className="font-sans-bn">{countdownLabel}</span>
         </div>
         <p className="font-sans-bn mx-auto mt-4 max-w-2xl px-3 text-sm leading-7 text-[#76545a] sm:text-base">
-          দুটি শুভ দিনে, অন্নপ্রাশনের পবিত্র মুহূর্ত আর প্রীতিভোজের আনন্দে—আপনাদের সান্নিধ্যেই পূর্ণ হবে এই উৎসব।
+          শুভ প্রীতিভোজের এই পবিত্র দিনে—আপনাদের সান্নিধ্য, ভালোবাসা ও আশীর্বাদেই পূর্ণ হবে আমাদের উৎসব।
         </p>
       </motion.div>
 
-      {/* Two Royal Patrika Event Cards with Ornamental Connector */}
-      <div className="relative grid grid-cols-1 items-stretch gap-8 md:grid-cols-2 md:gap-10">
-        {/* Desktop Golden Garland Connector Between Both Days */}
-        <div
-          className="pointer-events-none absolute top-1/2 left-1/2 z-20 hidden -translate-x-1/2 -translate-y-1/2 flex-col items-center md:flex"
-          aria-hidden="true"
-        >
-          <div className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-[#c7933b] bg-[#fffaf2] shadow-[0_8px_20px_rgba(158,31,45,0.22)]">
-            <LotusFlower size={30} />
-          </div>
-          <span className="mt-1.5 rounded-full border border-[#c7933b]/55 bg-[#fffaf2]/95 px-2.5 py-0.5 text-[10px] font-bold tracking-wide text-[#8c5a18] shadow-xs">
-            ৭ দিন পর
-          </span>
-        </div>
+      {/* Single Centered Royal Patrika Event Card */}
+      <div className="relative mx-auto grid max-w-lg grid-cols-1 items-stretch gap-8">
 
         {INVITATION_DATA.schedule.events.map((event, idx) => {
           const theme = EVENT_THEMES[event.id] ?? DEFAULT_THEME;
@@ -196,8 +160,8 @@ export const ScheduleSection: React.FC = () => {
                 className="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-[0.1]"
               />
 
-              {/* Subtle fluttering butterfly accent on second card */}
-              {!shouldReduceMotion && idx === 1 && (
+              {/* Subtle fluttering butterfly accent on card */}
+              {!shouldReduceMotion && (
                 <FestiveButterfly
                   size={26}
                   className="pointer-events-none absolute top-16 right-4 z-20 hidden sm:block"

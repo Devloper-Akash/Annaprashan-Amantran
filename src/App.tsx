@@ -7,10 +7,10 @@ import { ScrollProgressBar } from './components/ScrollProgressBar';
 import { AudioPlayer } from './components/AudioPlayer';
 import { HeroSection } from './components/HeroSection';
 import { BabyIntroSection } from './components/BabyIntroSection';
+import { PhotoJourneySection } from './components/PhotoJourneySection';
 import { FamilySection } from './components/FamilySection';
 import { ScheduleSection } from './components/ScheduleSection';
 import { VenueSection } from './components/VenueSection';
-import { FoodSection } from './components/FoodSection';
 import { ContactSection } from './components/ContactSection';
 
 export function App() {
@@ -87,10 +87,10 @@ export function App() {
             onExploreClick={handleExploreInvitation}
           />
           <BabyIntroSection />
+          <PhotoJourneySection />
           <FamilySection />
           <ScheduleSection />
           <VenueSection />
-          <FoodSection />
         </main>
 
         <div className="relative z-20">

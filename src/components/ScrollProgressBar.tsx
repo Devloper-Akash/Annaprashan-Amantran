@@ -4,10 +4,10 @@ import { motion, useScroll, useSpring } from 'motion/react';
 const SECTIONS = [
   { id: 'hero', label: 'শুভ সূচনা' },
   { id: 'baby-intro', label: 'অংশিকা' },
+  { id: 'memories', label: 'মধুর স্মৃতি' },
   { id: 'family', label: 'আমার পরিচয়' },
   { id: 'schedule', label: 'অনুষ্ঠান সূচি' },
   { id: 'venue', label: 'ঠিকানা' },
-  { id: 'food', label: 'খাওয়া-দাওয়া' },
   { id: 'contact', label: 'যোগাযোগ' },
 ] as const;
 
