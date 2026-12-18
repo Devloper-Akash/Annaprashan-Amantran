@@ -96,6 +96,46 @@ export const INVITATION_DATA = {
     subtitle: 'মাস পেরিয়ে মাসের গল্পে—আমাদের আদরের রাজকন্যার মিষ্টি কিছু মুহূর্ত।',
     photos: [
       {
+        id: 'july-1',
+        monthLabelBn: 'জুলাই ২০২৬',
+        monthLabelEn: 'July',
+        title: 'পৃথিবীতে প্রথম আগমন',
+        caption:
+          '৪ঠা জুলাই ২০২৬—প্রথমবার কোলে তুলে নেওয়া আমাদের ছোট্ট রাজকন্যা, মায়ের আদরের উষ্ণ কাঁথায় শান্তির ঘুম।',
+        photoSrc: './images/anshika-july-1.jpg',
+        photoAlt: 'জুলাই মাসে সদ্যোজাত অংশিকার ঘুমন্ত মুহূর্ত',
+      },
+      {
+        id: 'july-2',
+        monthLabelBn: 'জুলাই ২০২৬',
+        monthLabelEn: 'July',
+        title: 'প্রথম দিনের মিষ্টি স্বপ্ন',
+        caption:
+          'আলোয় ভরা প্রথম দিন—নরম গোলাপি-কমলা চাদরে মোড়া এক মুঠো স্বর্গীয় আনন্দ আমাদের জীবনে এসে পৌঁছাল।',
+        photoSrc: './images/anshika-july-2.jpg',
+        photoAlt: '৪ঠা জুলাই ২০২৬ তারিখে সদ্যোজাত অংশিকা',
+      },
+      {
+        id: 'july-3',
+        monthLabelBn: 'জুলাই ২০২৬',
+        monthLabelEn: 'July',
+        title: 'নিষ্পাপ ঘুমের পুতুল',
+        caption:
+          'গোলাপি তুলতুলে গাল আর কোঁকড়া কালো চুল—আদরের হাতে নিশ্চিন্তে ঘুমিয়ে থাকা আমাদের ছোট্ট পরী।',
+        photoSrc: './images/anshika-july-3.jpg',
+        photoAlt: 'জুলাই মাসে প্রিয়জনের কোলে ঘুমন্ত অংশিকা',
+      },
+      {
+        id: 'july-4',
+        monthLabelBn: 'জুলাই ২০২৬',
+        monthLabelEn: 'July',
+        title: 'নতুন পৃথিবী দেখার প্রথম চোখ',
+        caption:
+          'ধীরে ধীরে চোখ মেলে চারপাশের নতুন পৃথিবীটাকে চেনার চেষ্টা—বাড়ির নতুন অতিথি আর সবার নয়নের মণি।',
+        photoSrc: './images/anshika-july-4.jpg',
+        photoAlt: 'জুলাই মাসে বিছানায় শুয়ে তাকিয়ে থাকা ছোট্ট অংশিকা',
+      },
+      {
         id: 'august',
         monthLabelBn: 'আগস্ট ২০২৬',
         monthLabelEn: 'August',
